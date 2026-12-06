@@ -89,7 +89,7 @@ def S(b,s,d,al,be,y):
  ms=G(b,s)
  if not ms:return-M+y
  ms.sort(key=lambda m:not K2(m))
- be2=-M;bm=ms[0];al2=al
+ be2=al2=al;bm=ms[0]
  for q,m in enumerate(ms):
   u=A(b,m)
   if q==0:sc=-S(b,-s,d-1,-be,-al2,y+1)
